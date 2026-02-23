@@ -11,11 +11,11 @@ CREATE TABLE sales (
     CONSTRAINT fkitem FOREIGN KEY(itemid) REFERENCES item(itemid)
 );
  
-GRANT INSERT, UPDATE, DELETE, SELECT ON item TO user2;
-GRANT INSERT, UPDATE, DELETE, SELECT ON sales TO user2;
+GRANT INSERT, UPDATE, DELETE, SELECT ON item TO userb;
+GRANT INSERT, UPDATE, DELETE, SELECT ON sales TO userb;
  
-GRANT SELECT ON item TO user2; 
-GRANT SELECT ON sales TO user2;
+GRANT SELECT ON item TO userb; 
+GRANT SELECT ON sales TO userb;
  
 -- Insert sample data
 INSERT INTO item VALUES (1, 'Coffee', 100);
